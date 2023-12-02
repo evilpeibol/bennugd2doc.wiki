@@ -55,9 +55,9 @@
 
 ## ![Icono](imagenes/iconos/16/agradecimientos-flaticon.png) [Agradecimientos](agradecimientos)
 
-## [![Icono](imagenes/iconos/16/bennu.png) Foro de BennuGD](https://discord.com/channels/319584445084467200/859701481996812288)
+## [![Icono](imagenes/iconos/16/bennu.png) Foro de BennuGD](https://forum.bennugd.org/)
 
-## [![Icono](imagenes/iconos/16/discord-flaticon.png) Canal Discord de BennuGD2](http://www.gemixstudio.com/forums)
+## [![Icono](imagenes/iconos/16/discord-flaticon.png) Canal Discord de BennuGD2](https://discord.com/channels/319584445084467200/859701481996812288)
 
 ## ![Icono información](imagenes/iconos/16/informacion-flaticon.png) [Documentación](documentacion)
 
