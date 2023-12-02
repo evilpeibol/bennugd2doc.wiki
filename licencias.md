@@ -1,6 +1,6 @@
 # ![BENNUGD LOGO](imagenes/logos/bennu_logo.png)
 
-![Logo de BennuGD](imagenes/iconos/24/bennu.png) **BennuGD v2**
+![Logo de BennuGD](imagenes/iconos/24/bennu.png) **BennuGD2**
 
 ---
 
