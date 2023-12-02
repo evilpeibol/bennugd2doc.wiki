@@ -29,7 +29,9 @@ including commercial applications, and to alter it and redistribute it freely, s
 ## Licencia traducida
 
 Copyright © 2006-2014 SplinterGU (Fenix/Bennugd)
+
 Copyright © 2002-2006 Equipo Fenix (Fenix)
+
 Copyright © 1999-2002 José Luis Cebrián Pagüe (Fenix)
 
 Este software se proporciona "tal cual", sin ningún tipo de cambio expreso o implícito o garantía. En ningún caso los autores serán responsables de ningún daño que surjan del uso de este software.
