@@ -61,7 +61,7 @@
 
 ## ![Icono información](imagenes/iconos/16/informacion-flaticon.png) [Documentación](documentacion)
 
-* 2023-2024
+* 2023-2024 [Licencia MIT](https://opensource.org/license/mit/), [más acerca de la licencia MIT en Wikipedia](https://es.wikipedia.org/wiki/Licencia_MIT)
 
 * ![Icono de evilpeibol](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: github](https://github.com/evilpeibol)
 
