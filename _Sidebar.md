@@ -61,7 +61,7 @@
 
 ## ![Icono información](imagenes/iconos/16/informacion-flaticon.png) [Documentación](documentacion)
 
-* 2023-2024
+* Copyright © 2023-2024 Evilpeibol (Bennugd2doc)
 * Esta documentación posee una [Licencia MIT](https://opensource.org/license/mit/)
 * Más acerca de la licencia MIT en: [Wikipedia](https://es.wikipedia.org/wiki/Licencia_MIT)
 
