@@ -6,6 +6,8 @@
 
 ## Licencias
 
+[MIT LICENSE](https://opensource.org/license/mit/)
+
 Copyright © 2006-2014 SplinterGU (Fenix/Bennugd)
 
 Copyright © 2002-2006 Fenix Team (Fenix)
@@ -43,3 +45,4 @@ Se concede permiso a cualquier persona para utilizar este software para cualquie
 2. Las versiones fuente alteradas deben marcarse claramente como tales y no deben tergiversarse como software original.
 
 3. Este aviso no puede eliminarse ni modificarse de ninguna fuente de distribución.
+
