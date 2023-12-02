@@ -63,7 +63,7 @@
 
 * 2023-2024
 * Esta documentación posee una [Licencia MIT](https://opensource.org/license/mit/)
-* [Más acerca de la licencia MIT en Wikipedia](https://es.wikipedia.org/wiki/Licencia_MIT)
+* Más acerca de la licencia MIT en: [Wikipedia](https://es.wikipedia.org/wiki/Licencia_MIT)
 
 * ![Icono de evilpeibol](imagenes/iconos/16/evilpeibol.png) [**evilpeibol**: github](https://github.com/evilpeibol)
 
