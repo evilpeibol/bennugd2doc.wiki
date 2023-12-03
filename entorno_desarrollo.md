@@ -8,7 +8,7 @@ Es posible obtener extensiones creadas por la comunidad de BennuGD2, que amplía
 
 ## Compiladores
 
-### Compiladores: Versiones oficiales
+### ![icono](imagenes/iconos/32/bennu.png) Compiladores: Versiones oficiales
 
 * ![icono](imagenes/iconos/16/bennu.png) Oficial, SPlinterGU (Windows: 2023-11-23)
   * [bgd2-x86_64-w64-mingw32-2023-11-23.rar](https://cdn.discordapp.com/attachments/859701481996812288/1177312203326640190/bgd2-x86_64-w64-mingw32-2023-11-23.rar?ex=657b46ee&is=6568d1ee&hm=09641d162e6c3f253ce00893326457bcfc2e54049b24c6efa7c10245d32c2b72&)
@@ -23,12 +23,12 @@ Es posible obtener extensiones creadas por la comunidad de BennuGD2, que amplía
   * [bgd2-i386-linux-gnu-2023-11-17.tgz](https://cdn.discordapp.com/attachments/859701481996812288/1175177807828090910/bgd2-i386-linux-gnu-2023-11-17.tgz?ex=657cbd9f&is=656a489f&hm=87e72f09f72e48a8fa7e16bb8bf0cbf9a6faa88b47e9db5a30bf416a4dc2602e&)
   * Enlace del mensaje en [Discord](https://discord.com/channels/319584445084467200/859701481996812288/1175177809119936563)
 
-### Compiladores: Versiones no oficiales
+### ![icono](imagenes/iconos/32/bennu_nooficial.png) Compiladores: Versiones no oficiales
 
-* No Oficial, Rufidj (2023-11-23)
+* ![icono](imagenes/iconos/16/bennu_nooficial.png) No Oficial, Rufidj (2023-11-23)
   * [bgd2-x86_64-w64-mingw32-2023-11-23.rar](https://cdn.discordapp.com/attachments/859701481996812288/1180469627583725628/bgd2-x86_64-w64-mingw32-2023-11-23.rar?ex=657d8903&is=656b1403&hm=70ae19aeb1580c46028ce4f52ffbd0ac8e6261ef7e6fdb891ba98eec9b116b20&)
   * Enlace del mensaje en [Discord](https://discord.com/channels/319584445084467200/859701481996812288/1180469627910885427)
-* No Oficial, Rufidj (02-12-23)
+* ![icono](imagenes/iconos/16/bennu_nooficial.png) No Oficial, Rufidj (02-12-23)
   * [BennuGD2_02-12-23.zip](https://cdn.discordapp.com/attachments/859701481996812288/1180469627583725628/bgd2-x86_64-w64-mingw32-2023-11-23.rar?ex=657d8903&is=656b1403&hm=70ae19aeb1580c46028ce4f52ffbd0ac8e6261ef7e6fdb891ba98eec9b116b20&)
   * Enlace del mensaje en [Discord](https://discord.com/channels/319584445084467200/859701481996812288/1180600120593625108)
 
