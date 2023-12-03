@@ -1,39 +1,40 @@
-# ![Gemix Studio](imagenes/logos/gemix_logo.png)
+# ![BENNUGD](imagenes/logos/bennu_logo.png)
 
 ## Tipos de archivo soportados
 
-Gemix Studio soporta archivos de distinta índole para la creación de videojuegos:
+BennuGD2 soporta archivos de distinta índole para la creación de videojuegos:
 
 * **Imágenes:** Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga, Flic.
 * **Paletas de color:** Pal.
 * **Documentos de código fuente:** Prg.
 * **Audio digital:** Compac Disk (CD), Ogg, Wav, Pcm, Mp2, Mp3, Mod, S3m, Xm, It, Mid.
-* **Fuentes tipográficas:** Fnt.
+* **Video:**
+* **Fuentes tipográficas:** Fnt,
 * **Bases de datos:** Sql.
 
-## Imágenes soportadas ![Icono de imagen](imagenes/iconos/32/imagen-flaticon.png)
+## Imágenes soportadas ![Icono](imagenes/iconos/32/imagen-flaticon.png)
 
 Map, Fpg, Bmp, Jpeg , Pcx, Png, Tga
 
-### MAP ![Icono de Map editor](imagenes/iconos/32/map_editor.png)
+### MAP ![Icono](imagenes/iconos/32/map_editor.png)
 
-Formato de imagen creado para Div Games Studio. Gemix Studio es compatible con archivos map creados con Div Games Studio, aunque ha generado sus propias implementaciones respecto a este formato, dotándole de la posibilidad de usar 8 bit, 16 bit, 24 bit y 32 bit de profundidad en la paleta de colores.
+Formato de imagen creado para Div Games Studio. BennuGD2 es compatible con archivos map creados con Div Games Studio, aunque ha generado sus propias implementaciones respecto a este formato, dotándole de la posibilidad de usar 8 bit, 16 bit, 24 bit y 32 bit de profundidad en la paleta de colores.
 
 Div Games Studio no está capacitado para trabajar con imágenes con una profundidad de colores
 de más de 8 bit.
 
-### FPG ![Icono de Fpg editor](imagenes/iconos/32/fpg_editor.png)
+### FPG ![Icono](imagenes/iconos/32/fpg_editor.png)
 
 Conjunto de imágenes empaquetadas en un único archivo. Se necesita FPG editor para poder trabajar
 con el formato Fpg. Este editor se puede encontrar en el interior del paquete:
-Gemix Studio Tools BETA 7.5 Win32,
+BennuGD2 Tools BETA 7.5 Win32,
 [Descargar](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBetaTools7.5_WIN32.zip)
 
-### BMP ![Icono de imagen](imagenes/iconos/32/imagen-flaticon.png)
+### BMP ![Icono](imagenes/iconos/32/imagen-flaticon.png)
 
 Formato de imagen rasterizada de mapa de bits, del ingles bit map (Bmp). Creado por para el sistema Microsoft Windows en 1986, soporta diferentes paletas de colores, que van desde los 8 bit hasta los 24 bit. La ventaja de este formato de imágen es que no hay pérdida de calidad al no usar compresión, como contrapartida se obtienen imágenes de un mayor tamaño que en otros tipos de formato. Otro factor a tener en cuenta es que no permite guardar transparencias en las imágenes.
 
-### JPEG (JPG) ![Icono de imagen](imagenes/iconos/32/imagen-flaticon.png)
+### JPEG (JPG) ![Icono](imagenes/iconos/32/imagen-flaticon.png)
 
 Formato de imagen rasterizada, creada por Joint Photographic Experts Group (JPEG) en 1992.
 En español: Grupo mixto de expertos en fotografía.
@@ -49,11 +50,11 @@ La pérdida de datos en la imágen por la compresión puede provocar que se obse
 
 Jpeg permite la lectura y escritura de metadatos Exif, que puede albergar en su interior fecha y hora de creación de la imágen, información del copyright, geoetiquetas, datos de la cámara procedentes de la cámara que realizó la imágen, una vista previa en miniatura...
 
-### PCX ![Icono de imagen](imagenes/iconos/32/imagen-flaticon.png)
+### PCX ![Icono](imagenes/iconos/32/imagen-flaticon.png)
 
 El formato Pcx (de PiCture eXchange) es un formato de imagen digital, creado en 1985 por ZSoft Corporation en Marietta, Georgia (Estados Unidos). Fue el formato nativo del programa PC Paintbrush, uno de los primeros programas de gráficos populares que funcionaban bajo DOS en los primeros PCs. Su popularidad también se debe a que era uno de los formatos utilizados por el Deluxe Paint, junto con el ILBM. Admite imágenes en blanco y negro, en escala de grises y en color de hasta 24 bits. Usa la forma simple de la codificación run-length (un tipo de compresión sin pérdidas), aunque también admite compresión RLE (Run Length Encoding), lo que lo hace útil para reducir el tamaño de los archivos de imagen.
 
-### PNG ![Icono de imagen](imagenes/iconos/32/imagen-flaticon.png)
+### PNG ![Icono](imagenes/iconos/32/imagen-flaticon.png)
 
 El formato PNG (siglas en inglés de Portable Network Graphics, Gráficos de Red Portátiles) es un formato gráfico de imagen rasterizada basado en un algoritmo de compresión sin pérdida para bitmaps no sujeto a patentes. Este formato fue desarrollado en buena parte para solventar las deficiencias del formato GIF y permite almacenar imágenes con una mayor profundidad de contraste y otros datos importantes.
 
@@ -67,7 +68,7 @@ Admiten transparencias en las imágenes. También una paleta de color que va des
 
 La diferencia entre la calidad de imágen entre Jpg y Png es notoria puesto que PNG ofrece una compresión sin pérdida de información y JPG no lo hace. Como resultado, el tamaño de los archivos PNG será mayor que los JPG.
 
-### TGA ![Icono de imagen](imagenes/iconos/32/imagen-flaticon.png)
+### TGA ![Icono](imagenes/iconos/32/imagen-flaticon.png)
 
 Truevision TGA es un formato de fichero digital para imágenes rasterizadas o de mapas de bits. Fue el formato nativo para las tarjetas TARGA de Truevision Inc., que fueron unas de las primeras tarjetas gráficas para ordenadores personales en soportar imágenes truecolor o en millones de colores, lo que significa que es muy útil para digitalizar imágenes teniendo en cuenta la importancia de los archivos. Los ficheros TGA tienen la extensión ".tga" en los sistemas DOS y Windows de PC, y ".tpic" en los viejos sistemas Macintosh (Mac OS X usa la extensión ".tga"). El formato puede almacenar datos de imágenes de 1 a 32 bits de profundidad de color. Opcionalmente se puede utilizar la compresión sin pérdidas RLE. Según la versión inglesa de este mismo artículo, también puede incluir un canal alfa de 8 bits para transparencia.
 
@@ -95,7 +96,7 @@ Se admite la compresión RLE y el tamaño de imagen máximo es de 64.535 × 64.5
 
 Los formatos de archivo FLIC más conocidos en la extensión .FLI y .FLC, utilizados para almacenar archivos de animación. Es similar al GIF animado. El formato de animación FLIC fue desarrollado originalmente por Autodesk para su uso con Autodesk Animator y Autodesk Animator Pro.
 
-### Paletas de color ![Icono de paleta de color](imagenes/iconos/16/pal-flaticon.png)
+### Paletas de color ![Icono](imagenes/iconos/16/pal-flaticon.png)
 
 Cantidad de colores que podrá mostrar una imagen.
 
@@ -129,13 +130,13 @@ Contienen la paleta de colores de las imágenes rasterizadas. Una paleta suele c
 
 ### Código fuente
 
-#### PRG ![Icono de Gemix Studio](imagenes/iconos/32/gemix.png)
+#### PRG ![Icono](imagenes/iconos/32/gemix.png)
 
-Contiene código programado en Gemix Studio.
+Contiene código programado en BennuGD2.
 
-**Ejemplo:** fragmento de código fuente en Gemix Studio.
+**Ejemplo:** fragmento de código fuente en BennuGD2.
 
-```gemix copy
+```bennugd2 copy
 program ejemplo;
 begin
     mode_set(1280, 720, 16, mode_fullscreen);
@@ -146,24 +147,19 @@ begin
 end
 ```
 
-Se puede generar un videojuego con Gemix Studio utilizando un único archivo PRG, donde estará escrito el código fuente al completo.
+Se puede generar un videojuego con BennuGD2 utilizando un único archivo PRG, donde estará escrito el código fuente al completo.
 
 También existe la posibilidad de separar el código en distintos archivos: Para ello, en el archivo PRG principal, se deberá  indicar que estos archivos van a ser incluidos; con esta acción, se unirán todos los archivos en uno solo al ser compilados para generar un videojuego.
 
 ### Fuentes de tipográficas
 
-#### FNT ![Icono formato fnt](imagenes/iconos/16/fnt-flaticon.png)
+#### FNT ![Icono](imagenes/iconos/16/fnt-flaticon.png)
 
 Contiene archivos de imágenes que componen la estructura de un tipo de fuente, empleada para texto.
 
 **Vista previa de una fuente tipográfica FNT:**
 
-![Imagen de una fuente tipográfica e formato fnt](imagenes/entorno/fnt-ejemplo.png)
-
-Se necesita GemixStudio.FntGenerator para trabajar con este tipo de archivos.
-Puede encontrarlo en interior del paquete:
-
-[Gemix Studio Tools BETA 7.5 Win32](http://www.gemixstudio.com/space/gemixstudiobetas/final/GemixStudioBetaTools7.5_WIN32.zip)
+![Imagen](imagenes/entorno/fnt-ejemplo.png)
 
 ### Sistema de audio ![Icono de audio](imagenes/iconos/16/audio-flaticon.png)
 
@@ -171,7 +167,7 @@ Dentro del apartado de archivos de audio que el lenguaje soporta, hay que difere
 
 #### Música procedente de CD ![Icono de cd-rom](imagenes/iconos/16/musica-flaticon.png)
 
-El lenguaje de Gemix Studio, soporta manejo de pistas de audio procedente de unidades antiguas de Compac Disc. Esto se debe a que Div Games Studio ofrecía esta peculiaridad, adecuada para la época en la que se desarrolló, y Gemix Studio ha dado compatibilidad a esta y otras características del lenguaje.
+El lenguaje de BennuGD2, soporta manejo de pistas de audio procedente de unidades antiguas de Compac Disc. Esto se debe a que Div Games Studio ofrecía esta peculiaridad, adecuada para la época en la que se desarrolló, y BennuGD2 ha dado compatibilidad a esta y otras características del lenguaje.
 
 #### Música
 
