@@ -6,9 +6,15 @@ El entorno de desarrollo de BennuGD2 lo forman diversos programas, conformando u
 
 Es posible obtener extensiones creadas por la comunidad de BennuGD2, que amplían las capacidades del lenguaje o que el usuario desarrolle las suyas propias, mediante el uso de un SDK.
 
+## Tools en la página oficial
+
+Con editores de varios tipos, resaltado de sintaxis para editores de código, etc.
+
+* [https://www.bennugd.org/es/tools/](https://www.bennugd.org/es/tools/)
+
 ## Compiladores
 
-### ![icono](imagenes/iconos/32/bennu.png) Compiladores: Versiones oficiales
+### ![icono](imagenes/iconos/32/bennu.png) Compiladores: Versiones oficiales (beta)
 
 * ![icono](imagenes/iconos/16/bennu.png) Oficial, SPlinterGU (Windows: 2023-11-23)
   * [bgd2-x86_64-w64-mingw32-2023-11-23.rar](https://cdn.discordapp.com/attachments/859701481996812288/1177312203326640190/bgd2-x86_64-w64-mingw32-2023-11-23.rar?ex=657b46ee&is=6568d1ee&hm=09641d162e6c3f253ce00893326457bcfc2e54049b24c6efa7c10245d32c2b72&)
@@ -74,6 +80,25 @@ No existe un editor oficial de fuentes FNT para BennuGD2.
     * SecureAge: Malicious
   * [Código fuente](https://bitbucket.org/dacucar/smart-fpg-editor/src/master/)
   * [Instaladores](https://bitbucket.org/dacucar/smart-fpg-editor/downloads/)
+
+* **Pill-it**
+  * Creado por: [Davi To](https://tinb.forumcommunity.net/?act=Profile&MID=11473466)
+  * SO: Windows ![Icono](imagenes/iconos/16/windows-flaticon.png)
+  * Recopilador de imagenes ~ Crear fpg o "Pill"+ visor de fpg,  creado en BennuGD.
+  * Web: [https://tinb.forumcommunity.net/?t=61731158](https://tinb.forumcommunity.net/?t=61731158)
+  * [Pill-it](https://www.mediafire.com/file/9do9n6zcamkjx5k/Pill-it.rar/file)
+  * Información del autor:
+    * Para empezar necesitamos crear un fpg, en el bennupack hay varios editores a usar (enlaces) de los que recomienda usar para añadir imágenes, visualizarlas, cambiarlas al número deseado y hasta visualizarlas.
+    * "Pill it" es básicamente un script que recopila las imágenes que están dentro de una carpeta y las guarda bajo la numeración con la que están nombradas dentro del fpg, a la vez que guarda ese fpg con un numero correlativo al que exista, para no sobre-escribir.
+    * La única ventaja que hay con este programa es que metes las imágenes en un pis pas, los contras son bastantes comparado con los editores de fpg ya existentes, lo que se propone aquí es la agilidad a la hora de hacer el fpg.
+    * Si las imágenes no están numeradas no se guardarán.
+    * Para visualizar los archivos fpg, aparte de poder usar los citados editores anteriormente, contamos con el "Pill view" en el que mostrará todos los archivos en filas de 10 imágenes reescaladas a 100x100px manteniendo la proporción, donde con la rueda del ratón moverá por scroll las imágenes en grupos de 100. Lamentablemente no se visualizan los números de cada imagen (intentar que si se pueda) porque solo es eso, un visualizador rápido para salir del paso.
+    * En el archivo descargable nos encontaremos el programa: pillit.ex que ha de copiarse en cualquier carpeta.
+    * En el programa podemos advertir en la parte superior la leyenda de las imagenes que se van visualizando y en la inferior vemos en un lado el número de FPG con el que se guardarán y en la parte derecha una cuenta atras para salir automaticamente si no le damos a guardar.
+    * Para guardar solo tenemos que pulsar boton izquierdo del ratón. (Instrucciones en el "Leeme.txt").
+    * Si en esa carpeta hay imagenes SOLAMENTE enumeradas y un cantidad INFERIOR a 1000 imagenes, se añadiran al archivo FPG final resultante.
+    * La nomenclatura del FPG tendrá relación con los que haya y para no sobrescribir se numerará por el siguiente.
+    * Con el FPG resultante debemos de colocarlo en la carpeta adecuada para ejecutar el programa adecuado
 
 ## Herramientas de desarrollo
 
