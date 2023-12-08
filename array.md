@@ -22,37 +22,37 @@ También se pueden declarar tablas de varios tipos y en cualquier sección ([glo
 
 Tabla **[int](int)** de 4 elementos (de Mitabla[0] a Mitabla[3])
 
-```gemix
+```bennugd2
 Mitabla[3];
 ```
 
 Tabla **[int](int)** de 5 elementos (de tab[0] a tab[4])
   
-```gemix
+```bennugd2
 int tab[]=1,2,3,4,5;
 ```
 
 Tabla **[word](word)** de 2 elementos
 
-```gemix
+```bennugd2
 word tword[1];
 ```
 
 Tabla **[byte](byte)** de 4 elementos (inicializada a 11,22,0,0)
 
-```gemix
+```bennugd2
 byte tbyte[3]=11,22;
 ```
 
 Cadena de texto de hasta 256 caracteres (inicializada a "")
 
-```gemix
+```bennugd2
 string p;
 ```
 
 Cadena de texto de hasta 33 caracteres (inicializada a "hola")
 
-```gemix
+```bennugd2
 string q[32]= "hola";
 ```
 
@@ -72,7 +72,7 @@ Se permite acceder al elemento 0 simplemente con el nombre de la tabla, como si 
 
 Se pueden declarar tablas [int](int), [word](word) o [byte](byte) de 1, 2 o 3 dimensiones. Tanto la declaración de estas como el acceso a las mismas se debe hacer separando las dimensiones con comas. Por ejemplo, la siguiente declaración:
 
- ```gemix
+ ```bennugd2
  byte tabla[255,255];
  ```
 

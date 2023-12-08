@@ -16,7 +16,7 @@ Se muestra a continuación un programa con varias asignaciones.
 
 ### Ejemplo
 
-```gemix copy
+```bennugd2 copy
 program ejemplo_asignacion;
 begin
     x=x+1;
